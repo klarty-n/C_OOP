@@ -3,7 +3,7 @@
 #include "vector3D.h"
 #include <cstddef>
 
-class Vector3DSet {
+class Vector3DSet final{
 public:
     Vector3DSet() noexcept;
     Vector3DSet(const Vector3DSet& other);
